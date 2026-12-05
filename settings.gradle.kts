@@ -16,4 +16,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "HUB-ROTAS"
 
-include(":app")
+include(":aplicativo")
